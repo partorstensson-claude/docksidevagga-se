@@ -1,15 +1,35 @@
 <!DOCTYPE html>
-<html lang="sv">
+<!-- SÄSONGSLÄGE: byt data-season till "sommar" när vi öppnar för säsongen -->
+<html lang="sv" data-season="vinter">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dockside Vägga Mat och Brygga</title>
-<meta name="description" content="Dockside Vägga Mat & Brygga – sommarrestaurang i Vägga fiskehamn, Karlshamn. Pizza, räkmacka, spätta, sill och mos. Lunch alla dagar under säsong, väderskyddat med glastak.">
+<title>Dockside Vägga Mat &amp; Brygga – sommarkrogen i Vägga fiskehamn, Karlshamn</title>
+<meta name="description" content="Dockside Vägga Mat & Brygga – sommarrestaurang vid vattnet i Vägga fiskehamn, Karlshamn. Pizza, räkmacka, spätta, sill och mos. Lunch alla dagar under säsong, väderskyddat under glastak. Stängt vintertid.">
+<link rel="canonical" href="https://docksidevagga.se/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f4c6e">
+<meta property="og:type" content="restaurant">
+<meta property="og:site_name" content="Dockside Vägga Mat &amp; Brygga">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:url" content="https://docksidevagga.se/">
+<meta property="og:title" content="Dockside Vägga Mat &amp; Brygga – sommarkrogen i Vägga fiskehamn">
+<meta property="og:description" content="Pizza, lunch och fisk vid vattnet i Vägga fiskehamn, Karlshamn. Stängt vintertid – välkommen till systerkrogen Dockside Downtown på Kungsgatan 22.">
+<meta property="og:image" content="https://docksidevagga.se/img/kvall-bryggan-1600.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Kvällssol över uteserveringen på Dockside Vägga i Vägga fiskehamn">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Restaurant", "BarOrPub"], "@id": "https://docksidevagga.se/#restaurang", "name": "Dockside Vägga Mat & Brygga", "alternateName": "Dockside Vägga", "url": "https://docksidevagga.se/", "telephone": "+46454-12090", "description": "Sommarrestaurang vid vattnet i Vägga fiskehamn, Karlshamn. Napolitansk pizza, lunch, räkmacka, spätta, sill och mos. Väderskyddat under glastak. Stängt vintertid – systerkrog Dockside Downtown på Kungsgatan 22 har öppet året runt.", "image": ["https://docksidevagga.se/img/kvall-bryggan-1600.jpg", "https://docksidevagga.se/img/sommar-servering-1600.jpg"], "logo": "https://docksidevagga.se/img/logo.png", "servesCuisine": ["Napolitansk pizza", "Pizza", "Fisk och skaldjur", "Husmanskost"], "currenciesAccepted": "SEK", "address": {"@type": "PostalAddress", "streetAddress": "Idrottsvägen 42", "postalCode": "374 30", "addressLocality": "Karlshamn", "addressRegion": "Blekinge", "addressCountry": "SE"}, "hasMap": "https://www.google.com/maps/search/?api=1&query=Idrottsv%C3%A4gen+42+Karlshamn", "parentOrganization": {"@type": "Organization", "name": "PMT Holding AB"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Uteservering vid vattnet", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Väderskyddat under glastak", "value": true}]}</script>
+
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Oswald;font-weight:500;font-display:swap;src:url(assets/fonts/oswald-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Oswald;font-weight:700;font-display:swap;src:url(assets/fonts/oswald-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(assets/fonts/source-sans-3-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(assets/fonts/source-sans-3-latin-600-normal.woff2) format("woff2")}
 :root{color-scheme:light dark;--bg:light-dark(#f3f7f9,#0d1c26);--ink:light-dark(#0d2433,#e8f1f6);--sea:#0f4c6e;--sun:#f6c445;--mut:light-dark(#4f6676,#a9bfcc);--card:light-dark(#ffffff,#14293a)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
@@ -44,6 +64,18 @@ a{color:inherit}
 .vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
 .visit h3{font-family:Oswald,sans-serif;font-size:20px;margin:0 0 6px}
 .visit p{margin:0;color:var(--mut)}
+.pic picture,.pic img{display:block;width:100%;height:auto;border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+/* Säsongsläge */
+[data-season=vinter] .sommar-only{display:none}[data-season=sommar] .vinter-only{display:none}
+.winter{background:#0b3a55;color:#e8f1f6}
+.wg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:700px){.wg{grid-template-columns:1fr}}
+.winter h2{font-size:clamp(30px,4.5vw,44px);color:var(--sun);margin-bottom:12px}
+.winter p{margin:0 0 18px;font-size:18px;max-width:46ch}
+.winter img{width:100%;height:auto;border-radius:18px;display:block;aspect-ratio:4/3;object-fit:cover}
+.closed{display:inline-block;background:var(--sun);color:#0d2433;font-weight:700;border-radius:12px;padding:6px 14px;margin:0 0 14px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:22px}
+.photos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block}
 footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
 </style>
 </head>
@@ -52,26 +84,21 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
   <div>
     <img class="logo" src="img/logo.png" width="360" height="481" alt="Dockside Vägga logotyp">
     <h1>Dockside Vägga<span>Mat &amp; Brygga i Vägga fiskehamn</span></h1>
+    <p class="closed vinter-only">Stängt för säsongen – vi öppnar igen våren 2027</p>
     <p class="lead">Sommarkrogen vid vattnet i Karlshamn. Pizza, lunch och fisk från kallköket – under glastak när vädret krånglar, i solen när det inte gör det.</p>
-    <div class="btns"><a class="btn" href="tel:+4645412090">Ring 0454-120 90</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Idrottsv%C3%A4gen+42+Karlshamn">Hitta hit</a></div>
+    <div class="btns"><a class="btn vinter-only" href="https://docksidedowntown.se" data-ev="systerkrog">Öppet nu: Dockside Downtown</a><a class="btn sommar-only" href="tel:+4645412090">Ring 0454-120 90</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Idrottsv%C3%A4gen+42+Karlshamn">Hitta hit</a></div>
   </div>
-  <div class="pic" aria-hidden="true">
-  <svg viewBox="0 0 400 300">
-    <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9d98a"/><stop offset="1" stop-color="#f3a86b"/></linearGradient>
-    <linearGradient id="se" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d7aa3"/><stop offset="1" stop-color="#0b3a55"/></linearGradient></defs>
-    <rect width="400" height="300" fill="url(#sk)"/><circle cx="300" cy="150" r="34" fill="#fff3c4"/>
-    <rect y="170" width="400" height="130" fill="url(#se)"/>
-    <g stroke="#fff3c4" stroke-opacity=".5" stroke-width="2"><line x1="270" y1="185" x2="330" y2="185"/><line x1="280" y1="198" x2="320" y2="198"/><line x1="288" y1="211" x2="312" y2="211"/></g>
-    <rect x="30" y="118" width="170" height="56" fill="#e9f2f6"/><rect x="30" y="118" width="170" height="56" fill="#9cc6dc" opacity=".55"/>
-    <g stroke="#fff" stroke-width="3"><line x1="72" y1="118" x2="72" y2="174"/><line x1="115" y1="118" x2="115" y2="174"/><line x1="158" y1="118" x2="158" y2="174"/></g>
-    <path d="M22 120 L115 92 L208 120 Z" fill="#2b3f4c"/>
-    <rect x="0" y="174" width="240" height="12" fill="#7a5a3c"/><rect x="0" y="186" width="240" height="4" fill="#4e3825"/>
-    <g fill="#5e4430"><rect x="30" y="190" width="7" height="34"/><rect x="110" y="190" width="7" height="34"/><rect x="190" y="190" width="7" height="34"/></g>
-    <path d="M250 224 H340 L326 244 H262 Z" fill="#fff"/><path d="M262 244 H326" stroke="#0b3a55" stroke-width="3"/>
-    <line x1="296" y1="224" x2="296" y2="176" stroke="#fff" stroke-width="3"/><path d="M299 180 L330 220 H299 Z" fill="#f6c445"/>
-  </svg>
-  </div>
+  <div class="pic"><picture><source type="image/webp" srcset="img/kvall-bryggan-800.webp 800w, img/kvall-bryggan-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="img/kvall-bryggan-800.jpg" srcset="img/kvall-bryggan-800.jpg 800w, img/kvall-bryggan-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Kvällssol över uteserveringen på Dockside Vägga, med gäster vid borden och hamnen i bakgrunden" fetchpriority="high"></picture></div>
 </div></header>
+
+<section class="band winter vinter-only" id="vinter"><div class="wrap wg">
+  <div>
+    <h2>Längtar du redan till bryggan?</h2>
+    <p>Dockside Vägga har vintervila. Under tiden hittar du oss på systerkrogen Dockside Downtown, Kungsgatan 22 mitt i Karlshamn – samma ägare, napolitansk pizza, grill och bar. Öppet onsdag–söndag, ingen bordsbokning.</p>
+    <div class="btns"><a class="btn" href="https://docksidedowntown.se" data-ev="systerkrog">Till Dockside Downtown</a><a class="btn o" href="tel:+4645412090">Ring 0454-120 90</a></div>
+  </div>
+  <picture><source type="image/webp" srcset="img/vinter-800.webp"><img src="img/vinter-800.jpg" width="800" height="600" alt="Vinterkväll i Vägga fiskehamn" loading="lazy"></picture>
+</div></section>
 
 <section class="band food"><div class="wrap">
   <h2>Mat vid vattnet</h2>
@@ -81,6 +108,11 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
     <div class="card"><h3>Räkmacka &amp; spätta</h3><p>Klassiker från kallköket med havet runt hörnet.</p></div>
     <div class="card"><h3>Sill &amp; mos</h3><p>Nytt på menyn – svensk sommar på tallrik.</p></div>
   </div>
+  <div class="photos">
+    <picture><source type="image/webp" srcset="img/sommar-servering-800.webp"><img src="img/sommar-servering-800.jpg" width="800" height="600" alt="Full uteservering på bryggan en sommarkväll" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="img/pizzaugn-800.webp"><img src="img/pizzaugn-800.jpg" width="800" height="600" alt="Eld i den vedeldade pizzaugnen" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="img/hamnen-800.webp"><img src="img/hamnen-800.jpg" width="800" height="600" alt="Parasoller och bord på bryggan vid Vägga fiskehamn" loading="lazy"></picture>
+  </div>
 </div></section>
 
 <section class="band hours"><div class="wrap">
@@ -89,7 +121,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
     <div><h3>Högsäsong (sommar)</h3><dl><dt>Alla dagar</dt><dd>12–22</dd></dl></div>
     <div><h3>För- och eftersäsong</h3><dl><dt>Fredag</dt><dd>15–22</dd><dt>Lördag</dt><dd>12–22</dd><dt>Söndag</dt><dd>12–18</dd></dl></div>
   </div>
-  <p class="note">Tiderna för för- och eftersäsong är preliminära. Aktuella tider finns på vår Google-profil.</p>
+  <p class="note"><strong class="vinter-only">Just nu stängt för säsongen. </strong>Tiderna för för- och eftersäsong är preliminära. Aktuella tider finns på vår Google-profil.</p>
 </div></section>
 
 <section class="band visit"><div class="wrap">
@@ -128,7 +160,8 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a'); if(!a)return;
     var h=a.getAttribute('href')||'';
-    if(h.indexOf('tel:')===0) track('ring',a.textContent.trim());
+    if(a.getAttribute('data-ev')) track(a.getAttribute('data-ev'),a.textContent.trim());
+    else if(h.indexOf('tel:')===0) track('ring',a.textContent.trim());
     else if(h.indexOf('google.com/maps')>-1) track('vagbeskrivning',a.textContent.trim());
     else if(h==='#presentkort') track('presentkort',a.textContent.trim());
     else if(h==='#meny') track('se_menyn',a.textContent.trim());
