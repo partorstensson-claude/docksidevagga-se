@@ -21,13 +21,13 @@
 <meta property="og:url" content="https://docksidevagga.se/pl/">
 <meta property="og:title" content="Dockside Vägga Mat &amp; Brygga – letnia restauracja w porcie Vägga">
 <meta property="og:description" content="Pizza, lunch i ryby nad wodą w porcie Vägga, Karlshamn. Zimą nieczynne – zapraszamy do siostrzanej restauracji Dockside Downtown przy Kungsgatan 22.">
-<meta property="og:image" content="https://docksidevagga.se/img/kvall-bryggan-1600.jpg">
+<meta property="og:image" content="https://docksidevagga.se/img/kvall-ljusslingor-1600.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="1200">
-<meta property="og:image:alt" content="Wieczorne słońce nad tarasem Dockside Vägga w porcie Vägga">
+<meta property="og:image:alt" content="Letni wieczór na tarasie Dockside Vägga w porcie Vägga">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/fonts/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Restaurant", "BarOrPub"], "@id": "https://docksidevagga.se/#restaurang", "name": "Dockside Vägga Mat & Brygga", "alternateName": "Dockside Vägga", "url": "https://docksidevagga.se/", "telephone": "+46454-12090", "description": "Letnia restauracja nad wodą w porcie rybackim Vägga, Karlshamn. Pizza neapolitańska, lunch, kanapki z krewetkami, gładzica, śledź z puree. Osłonięta szklanym dachem. Zimą nieczynne – siostrzana restauracja Dockside Downtown przy Kungsgatan 22 jest otwarta przez cały rok.", "image": ["https://docksidevagga.se/img/kvall-bryggan-1600.jpg", "https://docksidevagga.se/img/sommar-servering-1600.jpg"], "logo": "https://docksidevagga.se/img/logo.png", "servesCuisine": ["Napolitansk pizza", "Pizza", "Fisk och skaldjur", "Husmanskost"], "currenciesAccepted": "SEK", "address": {"@type": "PostalAddress", "streetAddress": "Idrottsvägen 42", "postalCode": "374 30", "addressLocality": "Karlshamn", "addressRegion": "Blekinge", "addressCountry": "SE"}, "hasMap": "https://www.google.com/maps/search/?api=1&query=Idrottsv%C3%A4gen+42+Karlshamn", "parentOrganization": {"@type": "Organization", "name": "PMT Holding AB"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Uteservering vid vattnet", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Väderskyddat under glastak", "value": true}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Restaurant", "BarOrPub"], "@id": "https://docksidevagga.se/#restaurang", "name": "Dockside Vägga Mat & Brygga", "alternateName": "Dockside Vägga", "url": "https://docksidevagga.se/", "telephone": "+46454-12090", "description": "Letnia restauracja nad wodą w porcie rybackim Vägga, Karlshamn. Pizza neapolitańska, lunch, kanapki z krewetkami, gładzica, śledź z puree. Osłonięta szklanym dachem. Zimą nieczynne – siostrzana restauracja Dockside Downtown przy Kungsgatan 22 jest otwarta przez cały rok.", "image": ["https://docksidevagga.se/img/kvall-ljusslingor-1600.jpg", "https://docksidevagga.se/img/bar-hamnen-1600.jpg", "https://docksidevagga.se/img/natt-glasbyggnaden-1600.jpg"], "logo": "https://docksidevagga.se/img/logo.png", "servesCuisine": ["Napolitansk pizza", "Pizza", "Fisk och skaldjur", "Husmanskost"], "currenciesAccepted": "SEK", "address": {"@type": "PostalAddress", "streetAddress": "Idrottsvägen 42", "postalCode": "374 30", "addressLocality": "Karlshamn", "addressRegion": "Blekinge", "addressCountry": "SE"}, "hasMap": "https://www.google.com/maps/search/?api=1&query=Idrottsv%C3%A4gen+42+Karlshamn", "parentOrganization": {"@type": "Organization", "name": "PMT Holding AB"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Uteservering vid vattnet", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Väderskyddat under glastak", "value": true}]}</script>
 
 <link rel="icon" type="image/png" sizes="32x32" href="../img/icon-32.png">
 <link rel="apple-touch-icon" href="../img/icon-180.png">
@@ -88,6 +88,8 @@ a{color:inherit}
 .lang{background:var(--sea);padding:6px max(5vw,16px) 0;display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;font-size:14px;font-weight:600}
 .lang a{color:#fff;text-decoration:none;padding:8px 8px;min-height:36px;display:inline-flex;align-items:center;border-radius:8px}
 .lang a[aria-current]{background:#ffffff26}
+.card picture img{display:block;width:calc(100% + 44px);margin:-22px -22px 14px;max-width:none;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px 16px 0 0}
+.card{overflow:hidden}
 .photos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block}
 footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
 </style>
@@ -102,7 +104,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
     <p class="lead">Letnia restauracja nad wodą w Karlshamn. Pizza, lunch i ryby z zimnej kuchni – pod szklanym dachem, gdy pogoda się psuje, w słońcu, gdy dopisuje.</p>
     <div class="btns"><a class="btn vinter-only" href="https://docksidedowntown.se/pl/" data-ev="systerkrog">Teraz otwarte: Dockside Downtown</a><a class="btn sommar-only" href="tel:+4645412090">Zadzwoń: +46 454 120 90</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Idrottsv%C3%A4gen+42+Karlshamn">Dojazd</a></div>
   </div>
-  <div class="pic"><picture><source type="image/webp" srcset="../img/kvall-bryggan-800.webp 800w, ../img/kvall-bryggan-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/kvall-bryggan-800.jpg" srcset="../img/kvall-bryggan-800.jpg 800w, ../img/kvall-bryggan-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Wieczorne słońce nad tarasem Dockside Vägga, z gośćmi przy stolikach i portem w tle" fetchpriority="high"></picture></div>
+  <div class="pic"><picture><source type="image/webp" srcset="../img/kvall-ljusslingor-800.webp 800w, ../img/kvall-ljusslingor-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/kvall-ljusslingor-800.jpg" srcset="../img/kvall-ljusslingor-800.jpg 800w, ../img/kvall-ljusslingor-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Taras Dockside Vägga w letni wieczór – girlandy świetlne, goście przy stolikach i łodzie w porcie" fetchpriority="high"></picture></div>
 </div></header>
 
 <section class="band winter vinter-only" id="vinter"><div class="wrap wg">
@@ -117,15 +119,15 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
 <section class="band food"><div class="wrap">
   <h2>Jedzenie nad wodą</h2>
   <div class="grid">
-    <div class="card"><h3>Pizza</h3><p>Z tego jesteśmy najbardziej znani – i tak zostanie.</p></div>
-    <div class="card"><h3>Lunch codziennie</h3><p>W sezonie serwujemy lunch siedem dni w tygodniu.</p></div>
-    <div class="card"><h3>Kanapka z krewetkami i gładzica</h3><p>Klasyka z zimnej kuchni, z morzem tuż obok.</p></div>
-    <div class="card"><h3>Śledź z puree</h3><p>Nowość w menu – szwedzkie lato na talerzu.</p></div>
+    <div class="card"><picture><source type="image/webp" srcset="../img/pizzor-800.webp"><img src="../img/pizzor-800.jpg" width="800" height="600" alt="Świeżo upieczone neapolitańskie pizze w rzędzie na ladzie" loading="lazy"></picture><h3>Pizza</h3><p>Z tego jesteśmy najbardziej znani – i tak zostanie.</p></div>
+    <div class="card"><picture><source type="image/webp" srcset="../img/matsalen-800.webp"><img src="../img/matsalen-800.jpg" width="800" height="600" alt="Sala pod nowym drewnianym dachem, z czerwonymi krzesłami i widokiem na port" loading="lazy"></picture><h3>Lunch codziennie</h3><p>W sezonie serwujemy lunch siedem dni w tygodniu.</p></div>
+    <div class="card"><picture><source type="image/webp" srcset="../img/raksallad-800.webp"><img src="../img/raksallad-800.jpg" width="800" height="600" alt="Krewetki na sałacie z jajkiem, ogórkiem, koperkiem i cytryną" loading="lazy"></picture><h3>Kanapka z krewetkami i gładzica</h3><p>Klasyka z zimnej kuchni, z morzem tuż obok.</p></div>
+    <div class="card"><picture><source type="image/webp" srcset="../img/sill-mos-800.webp"><img src="../img/sill-mos-800.jpg" width="800" height="600" alt="Smażony śledź z puree ziemniaczanym, borówką i marynowanym ogórkiem" loading="lazy"></picture><h3>Śledź z puree</h3><p>Nowość w menu – szwedzkie lato na talerzu.</p></div>
   </div>
   <div class="photos">
-    <picture><source type="image/webp" srcset="../img/sommar-servering-800.webp"><img src="../img/sommar-servering-800.jpg" width="800" height="600" alt="Pełny taras na pomoście w letni wieczór" loading="lazy"></picture>
-    <picture><source type="image/webp" srcset="../img/pizzaugn-800.webp"><img src="../img/pizzaugn-800.jpg" width="800" height="600" alt="Ogień w opalanym drewnem piecu do pizzy" loading="lazy"></picture>
-    <picture><source type="image/webp" srcset="../img/hamnen-800.webp"><img src="../img/hamnen-800.jpg" width="800" height="600" alt="Parasole i stoliki na pomoście w porcie Vägga" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/bar-hamnen-800.webp"><img src="../img/bar-hamnen-800.jpg" width="800" height="600" alt="Bar w nowym budynku ze szklanymi ścianami otwartymi na port" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/bar-inne-800.webp"><img src="../img/bar-inne-800.jpg" width="800" height="600" alt="Bar pod drewnianym dachem z wiszącymi kieliszkami i roślinami" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/natt-glasbyggnaden-800.webp"><img src="../img/natt-glasbyggnaden-800.jpg" width="800" height="600" alt="Nowy przeszklony budynek oświetlony letnią nocą" loading="lazy"></picture>
   </div>
 </div></section>
 
