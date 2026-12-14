@@ -7,6 +7,12 @@
 <title>Dockside Vägga Mat &amp; Brygga – sommarkrogen i Vägga fiskehamn, Karlshamn</title>
 <meta name="description" content="Dockside Vägga Mat & Brygga – sommarrestaurang vid vattnet i Vägga fiskehamn, Karlshamn. Pizza, räkmacka, spätta, sill och mos. Lunch alla dagar under säsong, väderskyddat under glastak. Stängt vintertid.">
 <link rel="canonical" href="https://docksidevagga.se/">
+<link rel="alternate" hreflang="sv" href="https://docksidevagga.se/">
+<link rel="alternate" hreflang="en" href="https://docksidevagga.se/en/">
+<link rel="alternate" hreflang="de" href="https://docksidevagga.se/de/">
+<link rel="alternate" hreflang="da" href="https://docksidevagga.se/da/">
+<link rel="alternate" hreflang="pl" href="https://docksidevagga.se/pl/">
+<link rel="alternate" hreflang="x-default" href="https://docksidevagga.se/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0f4c6e">
 <meta property="og:type" content="restaurant">
@@ -30,6 +36,10 @@
 @font-face{font-family:Oswald;font-weight:700;font-display:swap;src:url(assets/fonts/oswald-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(assets/fonts/source-sans-3-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(assets/fonts/source-sans-3-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Oswald;font-weight:500;font-display:swap;src:url(assets/fonts/oswald-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:Oswald;font-weight:700;font-display:swap;src:url(assets/fonts/oswald-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(assets/fonts/source-sans-3-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(assets/fonts/source-sans-3-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
 :root{color-scheme:light dark;--bg:light-dark(#f3f7f9,#0d1c26);--ink:light-dark(#0d2433,#e8f1f6);--sea:#0f4c6e;--sun:#f6c445;--mut:light-dark(#4f6676,#a9bfcc);--card:light-dark(#ffffff,#14293a)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
@@ -73,20 +83,24 @@ a{color:inherit}
 .winter h2{font-size:clamp(30px,4.5vw,44px);color:var(--sun);margin-bottom:12px}
 .winter p{margin:0 0 18px;font-size:18px;max-width:46ch}
 .winter img{width:100%;height:auto;border-radius:18px;display:block;aspect-ratio:4/3;object-fit:cover}
-.closed{display:inline-block;background:var(--sun);color:#0d2433;font-weight:700;border-radius:12px;padding:6px 14px;margin:0 0 14px}
+.closed{display:inline-block;background:var(--sun);color:#0d2433;font-weight:700;border-radius:12px;padding:6px 14px;margin:16px 0 14px}
 .photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:22px}
+.lang{background:var(--sea);padding:6px max(5vw,16px) 0;display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;font-size:14px;font-weight:600}
+.lang a{color:#fff;text-decoration:none;padding:8px 8px;min-height:36px;display:inline-flex;align-items:center;border-radius:8px}
+.lang a[aria-current]{background:#ffffff26}
 .photos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block}
 footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
 </style>
 </head>
 <body>
+<nav class="lang" aria-label="Language"><a href="./" hreflang="sv" lang="sv" aria-current="true">Svenska</a><a href="en/" hreflang="en" lang="en">English</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="da/" hreflang="da" lang="da">Dansk</a><a href="pl/" hreflang="pl" lang="pl">Polski</a></nav>
 <header class="band hero"><div class="wrap hg">
   <div>
     <img class="logo" src="img/logo.png" width="360" height="481" alt="Dockside Vägga logotyp">
     <h1>Dockside Vägga<span>Mat &amp; Brygga i Vägga fiskehamn</span></h1>
     <p class="closed vinter-only">Stängt för säsongen – vi planerar att öppna helgerna från valborg 2027</p>
     <p class="lead">Sommarkrogen vid vattnet i Karlshamn. Pizza, lunch och fisk från kallköket – under glastak när vädret krånglar, i solen när det inte gör det.</p>
-    <div class="btns"><a class="btn vinter-only" href="https://docksidedowntown.se" data-ev="systerkrog">Öppet nu: Dockside Downtown</a><a class="btn sommar-only" href="tel:+4645412090">Ring 0454-120 90</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Idrottsv%C3%A4gen+42+Karlshamn">Hitta hit</a></div>
+    <div class="btns"><a class="btn vinter-only" href="https://docksidedowntown.se/" data-ev="systerkrog">Öppet nu: Dockside Downtown</a><a class="btn sommar-only" href="tel:+4645412090">Ring 0454-120 90</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Idrottsv%C3%A4gen+42+Karlshamn">Hitta hit</a></div>
   </div>
   <div class="pic"><picture><source type="image/webp" srcset="img/kvall-bryggan-800.webp 800w, img/kvall-bryggan-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="img/kvall-bryggan-800.jpg" srcset="img/kvall-bryggan-800.jpg 800w, img/kvall-bryggan-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Kvällssol över uteserveringen på Dockside Vägga, med gäster vid borden och hamnen i bakgrunden" fetchpriority="high"></picture></div>
 </div></header>
@@ -95,7 +109,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
   <div>
     <h2>Längtar du redan till bryggan?</h2>
     <p>Dockside Vägga har vintervila. Under tiden hittar du oss på systerkrogen Dockside Downtown, Kungsgatan 22 mitt i Karlshamn – samma ägare, napolitansk pizza, grill och bar. Öppet onsdag–söndag, ingen bordsbokning.</p>
-    <div class="btns"><a class="btn" href="https://docksidedowntown.se" data-ev="systerkrog">Till Dockside Downtown</a><a class="btn o" href="tel:+4645412090">Ring 0454-120 90</a></div>
+    <div class="btns"><a class="btn" href="https://docksidedowntown.se/" data-ev="systerkrog">Till Dockside Downtown</a><a class="btn o" href="tel:+4645412090">Ring 0454-120 90</a></div>
   </div>
   <picture><source type="image/webp" srcset="img/vinter-800.webp"><img src="img/vinter-800.jpg" width="800" height="600" alt="Vinterkväll i Vägga fiskehamn" loading="lazy"></picture>
 </div></section>
@@ -133,7 +147,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
     <div><h3>Dockside Live</h3><p>Håll utkik – vi planerar spelningar på bryggan.</p></div>
   </div>
 </div></section>
-<footer><div class="wrap">Dockside Vägga Mat &amp; Brygga drivs av PMT Holding AB · Idrottsvägen 42, Karlshamn · Systerkrog till <a href="https://docksidedowntown.se">Dockside Downtown</a>, Kungsgatan 22</div></footer>
+<footer><div class="wrap">Dockside Vägga Mat &amp; Brygga drivs av PMT Holding AB · Idrottsvägen 42, Karlshamn · Systerkrog till <a href="https://docksidedowntown.se/">Dockside Downtown</a>, Kungsgatan 22</div></footer>
 <!-- Cookie-godkännande + Google Analytics (laddas bara efter "Godkänn") -->
 <div id="ck" role="dialog" aria-live="polite" aria-label="Cookies" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:560px;margin:auto;background:#1b1410;color:#f4e9da;border-radius:16px;padding:16px 18px;box-shadow:0 10px 30px #0008;font:15px/1.45 'Source Sans 3',system-ui,sans-serif">
   <p style="margin:0 0 12px">Vi vill använda cookies från Google Analytics för att se hur många som besöker sidan. Vi använder det bara för vår egen besöksstatistik. Okej?</p>
