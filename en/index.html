@@ -14,7 +14,7 @@
 <link rel="alternate" hreflang="pl" href="https://docksidevagga.se/pl/">
 <link rel="alternate" hreflang="x-default" href="https://docksidevagga.se/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#121212">
+<meta name="theme-color" content="#2b78ad">
 <meta property="og:type" content="restaurant">
 <meta property="og:site_name" content="Dockside Vägga Mat &amp; Brygga">
 <meta property="og:locale" content="en_GB">
@@ -40,19 +40,19 @@
 @font-face{font-family:Oswald;font-weight:700;font-display:swap;src:url(../assets/fonts/oswald-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
 @font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(../assets/fonts/source-sans-3-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
 @font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(../assets/fonts/source-sans-3-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
-:root{color-scheme:light dark;--bg:light-dark(#f6f2ec,#101010);--ink:light-dark(#161616,#f2ede7);--sea:#121212;--sun:#b8261f;--red2:#b8261f;--mut:light-dark(#5b5550,#bab3ab);--card:light-dark(#ffffff,#1c1c1c)}
+:root{color-scheme:light dark;--bg:light-dark(#f7fafc,#0f1b24);--ink:light-dark(#13212b,#eef4f8);--sea:#2b78ad;--sun:#b8261f;--red2:#b8261f;--mut:light-dark(#4d5f6b,#b3c4cf);--card:light-dark(#ffffff,#182a36)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
 h1,h2{font-family:Oswald,Impact,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:auto}
 a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.hero{background:var(--sea);color:#fff}
+.hero{background:linear-gradient(180deg,#2b78ad 0%,#3f8cc1 55%,#79b7e0 100%);color:#fff}
 .hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
 .logo{display:block;width:clamp(110px,16vw,150px);height:auto;margin:0 0 16px}
 .hero h1{font-size:clamp(44px,8vw,84px);color:#fff}
-.hero h1 span{display:block;color:#d9d3cc;font-size:.42em;font-weight:500;margin-top:10px}
-.lead{font-size:19px;max-width:36ch;color:#d9d3cc;margin:18px 0 26px}
+.hero h1 span{display:block;color:#e3f1fb;font-size:.42em;font-weight:500;margin-top:10px}
+.lead{font-size:19px;max-width:36ch;color:#f1f7fb;margin:18px 0 26px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--sun);color:#fff;font-weight:600;text-decoration:none}
 .btn.o{background:none;color:#fff;border:2px solid #ffffff66}
@@ -66,7 +66,7 @@ a{color:inherit}
 .card{background:var(--card);border-radius:16px;padding:22px}
 .card h3{font-family:Oswald,sans-serif;font-size:22px;margin:0 0 6px;color:var(--ink)}
 .card p{margin:0;color:var(--mut)}
-.hours{background:#121212;color:#f2ede7;border-top:4px solid var(--sun)}
+.hours{background:#f4e2a4;color:#13212b}
 .hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
 .hours h3{font-family:Oswald,sans-serif;font-size:20px;margin:0 0 8px}
 .hours dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 18px}
@@ -78,7 +78,7 @@ a{color:inherit}
 .pic picture,.pic img{display:block;width:100%;height:auto;border-radius:18px;aspect-ratio:4/3;object-fit:cover}
 /* Säsongsläge */
 [data-season=vinter] .sommar-only{display:none}[data-season=sommar] .vinter-only{display:none}
-.winter{background:#1d1d1d;color:#f2ede7}
+.winter{background:#1f5f8b;color:#f1f7fb}
 .wg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
 @media(max-width:700px){.wg{grid-template-columns:1fr}}
 .winter h2{font-size:clamp(30px,4.5vw,44px);margin-bottom:12px}
@@ -170,7 +170,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
 </div></section>
 <footer><div class="wrap">Dockside Vägga Mat &amp; Brygga is run by PMT Holding AB · Idrottsvägen 42, Karlshamn · Sister restaurant of <a href="https://docksidedowntown.se/en/">Dockside Downtown</a>, Kungsgatan 22</div></footer>
 <!-- Cookie-godkännande + Google Analytics (laddas bara efter "Godkänn") -->
-<div id="ck" role="dialog" aria-live="polite" aria-label="Cookies" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:560px;margin:auto;background:#121212;color:#f2ede7;border-radius:16px;padding:16px 18px;box-shadow:0 10px 30px #0008;font:15px/1.45 'Source Sans 3',system-ui,sans-serif">
+<div id="ck" role="dialog" aria-live="polite" aria-label="Cookies" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:560px;margin:auto;background:#13212b;color:#eef4f8;border-radius:16px;padding:16px 18px;box-shadow:0 10px 30px #0008;font:15px/1.45 'Source Sans 3',system-ui,sans-serif">
   <p style="margin:0 0 12px">We'd like to use Google Analytics cookies to count visitors. We only use it for our own visitor statistics. Okay?</p>
   <div style="display:flex;gap:10px;flex-wrap:wrap">
     <button type="button" id="ck-yes" style="min-height:44px;padding:0 20px;border:0;border-radius:999px;background:#b8261f;color:#fff;font:inherit;font-weight:700;cursor:pointer">Accept</button>
