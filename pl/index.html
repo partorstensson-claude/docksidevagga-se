@@ -20,7 +20,7 @@
 <meta property="og:locale" content="pl_PL">
 <meta property="og:url" content="https://docksidevagga.se/pl/">
 <meta property="og:title" content="Dockside Vägga Mat &amp; Brygga – letnia restauracja w porcie Vägga">
-<meta property="og:description" content="Słoneczna strona portu Vägga – najlepsze wieczorne słońce w Karlshamn. Pizza, lunch i ryby nad wodą, można też przypłynąć łodzią. Zimą zamknięte – zapraszamy do siostrzanej restauracji Dockside Downtown przy Kungsgatan 22.">
+<meta property="og:description" content="Słoneczna strona portu Vägga z wieczornym słońcem nad wodą. Pizza, lunch i ryby nad wodą, można też przypłynąć łodzią. Zimą zamknięte – zapraszamy do siostrzanej restauracji Dockside Downtown przy Kungsgatan 22.">
 <meta property="og:image" content="https://docksidevagga.se/img/kvall-ljusslingor-1600.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="1200">
@@ -40,7 +40,7 @@
 @font-face{font-family:Oswald;font-weight:700;font-display:swap;src:url(../assets/fonts/oswald-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
 @font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(../assets/fonts/source-sans-3-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
 @font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(../assets/fonts/source-sans-3-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
-:root{color-scheme:light dark;--bg:light-dark(#f7fafc,#0f1b24);--ink:light-dark(#13212b,#eef4f8);--sea:#2b78ad;--sun:#b8261f;--red2:#b8261f;--mut:light-dark(#4d5f6b,#b3c4cf);--card:light-dark(#ffffff,#182a36)}
+:root{color-scheme:light dark;--bg:light-dark(#f7fafc,#0f1b24);--ink:light-dark(#13212b,#eef4f8);--sea:#2b78ad;--sun:#9e4a3f;--red2:#9e4a3f;--mut:light-dark(#4d5f6b,#b3c4cf);--card:light-dark(#ffffff,#182a36)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
 h1,h2{font-family:Oswald,Impact,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
@@ -89,7 +89,7 @@ a{color:inherit}
 .winter h2{font-size:clamp(30px,4.5vw,44px);margin-bottom:12px}
 .winter p{margin:0 0 18px;font-size:18px;max-width:46ch}
 .winter img{width:100%;height:auto;border-radius:18px;display:block;aspect-ratio:4/3;object-fit:cover}
-.closed{display:inline-block;background:var(--sun);color:#fff;font-weight:700;border-radius:12px;padding:6px 14px;margin:16px 0 14px}
+.closed{display:inline-block;background:transparent;color:#fff;border:2px solid #ffffffb0;font-weight:700;border-radius:12px;padding:6px 14px;margin:16px 0 14px}
 .photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:22px}
 .lang{background:var(--sea);padding:6px max(5vw,16px) 0;display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;font-size:14px;font-weight:600}
 .lang a{color:#fff;text-decoration:none;padding:8px 8px;min-height:36px;display:inline-flex;align-items:center;border-radius:8px}
@@ -109,7 +109,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
     <img class="logo" src="../img/logo.png" width="360" height="481" alt="Logo Dockside Vägga">
     <h1>Dockside Vägga<span>Jedzenie i napoje w porcie Vägga</span></h1>
     <p class="closed vinter-only">Zamknięte po sezonie – planujemy otwarcie w weekendy od 30 kwietnia 2027</p>
-    <p class="lead">Letnia restauracja po słonecznej stronie portu Vägga. Wieczorne słońce towarzyszy Ci aż do zachodu nad portem – najlepsze w Karlshamn, żadna inna restauracja w mieście go nie ma. Pizza, lunch i ryby, a przypłynąć można też łodzią.</p>
+    <p class="lead">Letnia restauracja po słonecznej stronie portu Vägga. Wieczorne słońce towarzyszy Ci aż do zachodu nad portem. Pizza, lunch i ryby, a przypłynąć można też łodzią.</p>
     <div class="btns"><a class="btn vinter-only" href="https://docksidedowntown.se/pl/" data-ev="systerkrog">Teraz otwarte: Dockside Downtown</a><a class="btn sommar-only" href="tel:+4645412090">Zadzwoń: +46 454 120 90</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Idrottsv%C3%A4gen+42+Karlshamn">Dojazd</a></div>
   </div>
   <div class="pic slides" aria-roledescription="bildspel"><picture class="on"><source type="image/webp" srcset="../img/kvall-ljusslingor-800.webp 800w, ../img/kvall-ljusslingor-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/kvall-ljusslingor-800.jpg" srcset="../img/kvall-ljusslingor-800.jpg 800w, ../img/kvall-ljusslingor-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Taras Dockside Vägga w letni wieczór – girlandy świetlne, goście przy stolikach i łodzie w porcie" fetchpriority="high"></picture><picture><source type="image/webp" srcset="../img/solnedgang-hamnen-800.webp 800w, ../img/solnedgang-hamnen-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/solnedgang-hamnen-800.jpg" srcset="../img/solnedgang-hamnen-800.jpg 800w, ../img/solnedgang-hamnen-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Zachód słońca nad portem rybackim Vägga z łodziami przy pomoście" loading="lazy"></picture><picture><source type="image/webp" srcset="../img/brygga-fullsatt-800.webp 800w, ../img/brygga-fullsatt-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/brygga-fullsatt-800.jpg" srcset="../img/brygga-fullsatt-800.jpg 800w, ../img/brygga-fullsatt-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Pełny pomost w letni wieczór pod girlandami świateł" loading="lazy"></picture><picture><source type="image/webp" srcset="../img/natt-glasbyggnaden-800.webp 800w, ../img/natt-glasbyggnaden-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/natt-glasbyggnaden-800.jpg" srcset="../img/natt-glasbyggnaden-800.jpg 800w, ../img/natt-glasbyggnaden-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Nowy przeszklony budynek oświetlony letnią nocą" loading="lazy"></picture><picture><source type="image/webp" srcset="../img/pizzabagare-800.webp 800w, ../img/pizzabagare-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/pizzabagare-800.jpg" srcset="../img/pizzabagare-800.jpg 800w, ../img/pizzabagare-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Pizzaiolo wykłada świeżo upieczone pizze na ladę" loading="lazy"></picture><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
@@ -178,7 +178,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
 <div id="ck" role="dialog" aria-live="polite" aria-label="Cookies" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:560px;margin:auto;background:#13212b;color:#eef4f8;border-radius:16px;padding:16px 18px;box-shadow:0 10px 30px #0008;font:15px/1.45 'Source Sans 3',system-ui,sans-serif">
   <p style="margin:0 0 12px">Chcielibyśmy używać plików cookie Google Analytics, aby liczyć odwiedzających – wyłącznie do własnych statystyk. Zgoda?</p>
   <div style="display:flex;gap:10px;flex-wrap:wrap">
-    <button type="button" id="ck-yes" style="min-height:44px;padding:0 20px;border:0;border-radius:999px;background:#b8261f;color:#fff;font:inherit;font-weight:700;cursor:pointer">Akceptuję</button>
+    <button type="button" id="ck-yes" style="min-height:44px;padding:0 20px;border:0;border-radius:999px;background:#9e4a3f;color:#fff;font:inherit;font-weight:700;cursor:pointer">Akceptuję</button>
     <button type="button" id="ck-no" style="min-height:44px;padding:0 20px;border:2px solid #ffffff80;border-radius:999px;background:transparent;color:#fff;font:inherit;font-weight:600;cursor:pointer">Odrzucam</button>
   </div>
 </div>
