@@ -76,6 +76,11 @@ a{color:inherit}
 .visit h3{font-family:Oswald,sans-serif;font-size:20px;margin:0 0 6px}
 .visit p{margin:0;color:var(--mut)}
 .pic picture,.pic img{display:block;width:100%;height:auto;border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+.slides{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden}
+.slides picture{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}.slides picture.on{opacity:1}
+.slides picture img{width:100%;height:100%;object-fit:cover;border-radius:0}
+.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:8px;z-index:2}
+.dots i{width:8px;height:8px;border-radius:50%;background:#ffffff80}.dots i.on{background:#fff}
 /* Säsongsläge */
 [data-season=vinter] .sommar-only{display:none}[data-season=sommar] .vinter-only{display:none}
 .winter{background:#1f5f8b;color:#f1f7fb}
@@ -107,7 +112,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
     <p class="lead">Das Sommerrestaurant auf der Sonnenseite des Hafens Vägga. Die Abendsonne bleibt, bis sie über dem Hafen untergeht – die beste Abendsonne in Karlshamn, kein anderes Restaurant der Stadt hat sie. Pizza, Mittagessen und Fisch, und Sie können mit dem Boot kommen.</p>
     <div class="btns"><a class="btn vinter-only" href="https://docksidedowntown.se/de/" data-ev="systerkrog">Jetzt geöffnet: Dockside Downtown</a><a class="btn sommar-only" href="tel:+4645412090">Anrufen: +46 454 120 90</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Idrottsv%C3%A4gen+42+Karlshamn">Anfahrt</a></div>
   </div>
-  <div class="pic"><picture><source type="image/webp" srcset="../img/kvall-ljusslingor-800.webp 800w, ../img/kvall-ljusslingor-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/kvall-ljusslingor-800.jpg" srcset="../img/kvall-ljusslingor-800.jpg 800w, ../img/kvall-ljusslingor-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Die Terrasse von Dockside Vägga an einem Sommerabend, mit Lichterketten, Gästen an den Tischen und Booten im Hafen" fetchpriority="high"></picture></div>
+  <div class="pic slides" aria-roledescription="bildspel"><picture class="on"><source type="image/webp" srcset="../img/kvall-ljusslingor-800.webp 800w, ../img/kvall-ljusslingor-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/kvall-ljusslingor-800.jpg" srcset="../img/kvall-ljusslingor-800.jpg 800w, ../img/kvall-ljusslingor-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Die Terrasse von Dockside Vägga an einem Sommerabend, mit Lichterketten, Gästen an den Tischen und Booten im Hafen" fetchpriority="high"></picture><picture><source type="image/webp" srcset="../img/solnedgang-hamnen-800.webp 800w, ../img/solnedgang-hamnen-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/solnedgang-hamnen-800.jpg" srcset="../img/solnedgang-hamnen-800.jpg 800w, ../img/solnedgang-hamnen-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Sonnenuntergang über dem Fischerhafen Vägga mit Booten am Steg" loading="lazy"></picture><picture><source type="image/webp" srcset="../img/brygga-fullsatt-800.webp 800w, ../img/brygga-fullsatt-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/brygga-fullsatt-800.jpg" srcset="../img/brygga-fullsatt-800.jpg 800w, ../img/brygga-fullsatt-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Voller Steg an einem Sommerabend unter den Lichterketten" loading="lazy"></picture><picture><source type="image/webp" srcset="../img/natt-glasbyggnaden-800.webp 800w, ../img/natt-glasbyggnaden-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/natt-glasbyggnaden-800.jpg" srcset="../img/natt-glasbyggnaden-800.jpg 800w, ../img/natt-glasbyggnaden-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Das neue Glasgebäude, beleuchtet in einer Sommernacht" loading="lazy"></picture><picture><source type="image/webp" srcset="../img/pizzabagare-800.webp 800w, ../img/pizzabagare-1600.webp 1600w" sizes="(max-width:700px) 100vw, 48vw"><img src="../img/pizzabagare-800.jpg" srcset="../img/pizzabagare-800.jpg 800w, ../img/pizzabagare-1600.jpg 1600w" sizes="(max-width:700px) 100vw, 48vw" width="800" height="600" alt="Der Pizzabäcker stellt frisch gebackene Pizzen auf den Tresen" loading="lazy"></picture><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
 </div></header>
 
 <section class="band winter vinter-only" id="vinter"><div class="wrap wg">
@@ -208,6 +213,11 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
   var f=document.querySelector('footer .wrap');
   if(f){var b=document.createElement('button');b.type='button';b.textContent='Cookie-Einstellungen';b.style.cssText='margin-left:8px;background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer';b.onclick=function(){box.hidden=false;};f.appendChild(document.createTextNode(' · '));f.appendChild(b);}
 })();
+</script>
+<script>
+(function(){var w=document.querySelector('.slides');if(!w)return;var p=w.querySelectorAll('picture'),d=w.querySelectorAll('.dots i'),i=0;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+setInterval(function(){if(document.hidden)return;p[i].classList.remove('on');d[i].classList.remove('on');i=(i+1)%p.length;p[i].classList.add('on');d[i].classList.add('on')},5000);})();
 </script>
 </body>
 
