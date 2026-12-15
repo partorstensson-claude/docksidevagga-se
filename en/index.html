@@ -90,6 +90,8 @@ a{color:inherit}
 .lang a[aria-current]{background:#ffffff26}
 .card picture img{display:block;width:calc(100% + 44px);margin:-22px -22px 14px;max-width:none;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px 16px 0 0}
 .card{overflow:hidden}
+.photos.four{grid-template-columns:repeat(4,1fr)}@media(max-width:900px){.photos.four{grid-template-columns:1fr 1fr}}
+.lead2{color:var(--mut);margin:6px 0 4px}
 .photos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block}
 footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
 </style>
@@ -121,13 +123,28 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
   <div class="grid">
     <div class="card"><picture><source type="image/webp" srcset="../img/pizzor-800.webp"><img src="../img/pizzor-800.jpg" width="800" height="600" alt="Freshly baked Neapolitan pizzas lined up on the counter" loading="lazy"></picture><h3>Pizza</h3><p>What we're best known for – and always will be.</p></div>
     <div class="card"><picture><source type="image/webp" srcset="../img/matsalen-800.webp"><img src="../img/matsalen-800.jpg" width="800" height="600" alt="The dining room under the new wooden roof, with red chairs and a view of the harbour" loading="lazy"></picture><h3>Lunch every day</h3><p>In season we serve lunch seven days a week.</p></div>
-    <div class="card"><picture><source type="image/webp" srcset="../img/raksallad-800.webp"><img src="../img/raksallad-800.jpg" width="800" height="600" alt="Shrimps on salad with egg, cucumber, dill and lemon" loading="lazy"></picture><h3>Shrimp sandwich &amp; plaice</h3><p>Classics from the cold kitchen, with the sea right there.</p></div>
+    <div class="card"><picture><source type="image/webp" srcset="../img/rakmacka-800.webp"><img src="../img/rakmacka-800.jpg" width="800" height="600" alt="Shrimp sandwich with hand-peeled shrimp, egg, roe and salad" loading="lazy"></picture><h3>Shrimp sandwich &amp; plaice</h3><p>Classics from the cold kitchen, with the sea right there.</p></div>
     <div class="card"><picture><source type="image/webp" srcset="../img/sill-mos-800.webp"><img src="../img/sill-mos-800.jpg" width="800" height="600" alt="Fried herring with mashed potatoes, lingonberries and pickled cucumber" loading="lazy"></picture><h3>Herring &amp; mash</h3><p>New on the menu – a Swedish summer on a plate.</p></div>
   </div>
   <div class="photos">
     <picture><source type="image/webp" srcset="../img/bar-hamnen-800.webp"><img src="../img/bar-hamnen-800.jpg" width="800" height="600" alt="The bar in the new building with the glass walls open to the harbour" loading="lazy"></picture>
     <picture><source type="image/webp" srcset="../img/bar-inne-800.webp"><img src="../img/bar-inne-800.jpg" width="800" height="600" alt="The bar under the wooden roof with hanging glasses and plants" loading="lazy"></picture>
     <picture><source type="image/webp" srcset="../img/natt-glasbyggnaden-800.webp"><img src="../img/natt-glasbyggnaden-800.jpg" width="800" height="600" alt="The new glass building lit up on a summer night" loading="lazy"></picture>
+  </div>
+</div></section>
+
+<section class="band summer"><div class="wrap">
+  <h2>Summer on the jetty</h2>
+  <p class="lead2">Sunset over the harbour, something good in your glass and music on the jetty.</p>
+  <div class="photos four">
+    <picture><source type="image/webp" srcset="../img/solnedgang-hamnen-800.webp 800w, ../img/solnedgang-hamnen-1600.webp 1600w" sizes="(max-width:700px) 100vw, 25vw"><img src="../img/solnedgang-hamnen-800.jpg" width="800" height="600" alt="Sunset over Vägga fishing harbour with boats at the jetty" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/brygga-fullsatt-800.webp 800w, ../img/brygga-fullsatt-1600.webp 1600w" sizes="(max-width:700px) 100vw, 25vw"><img src="../img/brygga-fullsatt-800.jpg" width="800" height="600" alt="A packed jetty on a summer evening under the string lights" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/pizzabagare-800.webp 800w, ../img/pizzabagare-1600.webp 1600w" sizes="(max-width:700px) 100vw, 25vw"><img src="../img/pizzabagare-800.jpg" width="800" height="600" alt="The pizza chef sets out freshly baked pizzas on the counter" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/spatta-800.webp 800w, ../img/spatta-1600.webp 1600w" sizes="(max-width:700px) 100vw, 25vw"><img src="../img/spatta-800.jpg" width="800" height="600" alt="Fried plaice with new potatoes, salad, lemon and remoulade" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/bloody-mary-bryggan-800.webp 800w, ../img/bloody-mary-bryggan-1600.webp 1600w" sizes="(max-width:700px) 100vw, 25vw"><img src="../img/bloody-mary-bryggan-800.jpg" width="800" height="600" alt="Bloody Mary with celery on the jetty" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/hugo-prosecco-800.webp 800w, ../img/hugo-prosecco-1600.webp 1600w" sizes="(max-width:700px) 100vw, 25vw"><img src="../img/hugo-prosecco-800.jpg" width="800" height="600" alt="Hugo with elderflower liqueur and Prosecco in the sun by the water" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/sangria-800.webp 800w, ../img/sangria-1600.webp 1600w" sizes="(max-width:700px) 100vw, 25vw"><img src="../img/sangria-800.jpg" width="800" height="600" alt="Sangria in a glass and carafe on a table by the water" loading="lazy"></picture>
+    <picture><source type="image/webp" srcset="../img/live-scen-800.webp 800w, ../img/live-scen-1600.webp 1600w" sizes="(max-width:700px) 100vw, 25vw"><img src="../img/live-scen-800.jpg" width="800" height="600" alt="Live music on the stage by the harbour on a summer evening" loading="lazy"></picture>
   </div>
 </div></section>
 
